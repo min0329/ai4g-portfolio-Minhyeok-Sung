@@ -92,6 +92,7 @@ Open https://studyscrolly.lovable.app in a browser. Provide study material, sele
 
 A demonstration video accompanies this submission and shows the prototype's intended end-to-end user journey.
 
+demo video: https://drive.google.com/file/d/1gqMAYWy688loSSLkNhxw-ti5T69StVhp/view
 ---
 
 ## 4. Why this solution fits the problem
