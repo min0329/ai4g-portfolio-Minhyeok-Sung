@@ -29,7 +29,6 @@ My practice project and my COCO screens (first and improved version) are in my p
 
 ## 2. Why do you want to achieve it?
 
-_[Rewrite this in your own words]_
 One of my roles in our team is to contribute to the UX/UI design of our prototype, but I have never used a design tool. Right now I can only describe ideas; I want to be able to turn them into real screens myself. Design skills are also useful for my International Business career: understanding how users experience a product helps in marketing, product and business development, and Figma is used in many companies.
 
 **My starting level:** I have never used Figma or any other design tool. I have no experience with frames, auto layout, components or prototyping. (At the start I will rate myself 1–5 on each of the 7 skills; at the end I rate myself again and show proof.)
@@ -53,10 +52,9 @@ One of my roles in our team is to contribute to the UX/UI design of our prototyp
 **People:**
 - My team: decide which part of the prototype I design; give feedback on my screens.
 - My supervisor: check on my progress in the meetings.
-- Optional: 2–3 newcomers to give quick feedback on my COCO screens.
 
 **Tools & software:**
-Figma (the free Starter plan is enough; the free Education plan for students is a bonus if verification works).
+Figma & YouTube
 
 **Courses & resources (all free):**
 - Main course: *Figma Design for beginners* — Figma's official free course (about 3 hours, self-paced): https://help.figma.com/hc/en-us/articles/30848209492887
