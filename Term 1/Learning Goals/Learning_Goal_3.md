@@ -7,7 +7,7 @@ Building and testing a source-based AI assistant for COCO (no coding, in Noteboo
 
 ## 1. What will you achieve?
 
-I will learn how to build an AI assistant that answers newcomers' questions **only from official sources**, and how to test and improve it with measurable results. I will build it in **Google NotebookLM** (free, no coding).
+I will learn how to build an AI assistant that answers newcomers' questions **only from official sources**, and how to test and improve it with measurable results. I will build it in **Google NotebookLM**.
 
 Concretely, I will:
 
@@ -26,8 +26,7 @@ My COCO assistant, my test set and my scoring sheet showing all 3 rounds (with t
 
 ## 2. Why do you want to achieve it?
 
-_[Rewrite this in your own words]_
-Our team plans a chatbot that guides newcomers, and I want to understand how such an assistant actually works and how you make it reliable — without needing to code. Our survey showed that newcomers struggle with information that is spread out, outdated or hard to trust, and that they trust official sources most. An assistant that only answers from official sources and always shows where its answer comes from tackles exactly that. I also want to learn how businesses can use AI tools like this to work faster, and how to measure whether an AI tool really does a good job.
+Our team plans a chatbot that guides newcomers, and I want to understand how such an assistant actually works and how you make it reliable - without needing to code. Our survey showed that newcomers struggle with information that is spread out, outdated or hard to trust, and that they trust official sources most. An assistant that only answers from official sources and always shows where its answer comes from tackles exactly that. I also want to learn how businesses can use AI tools like this to work faster, and how to measure whether an AI tool really does a good job.
 
 **My starting level:** I have used AI chatbots as a normal user, but I have never built an AI assistant, written instructions for one, made a test set, or measured and improved AI answers systematically.
 
@@ -56,10 +55,10 @@ Our team plans a chatbot that guides newcomers, and I want to understand how suc
 - A Dutch-speaking teammate: help checking sources that are only in Dutch.
 
 **Tools & software:**
-- Google NotebookLM (free with a Google account): https://notebooklm.google.com/
+- Google NotebookLM: https://notebooklm.google.com/
 - Excel for the scoring sheet.
 
-**Courses & resources (all free):**
+**Courses & resources:**
 - Google's official NotebookLM Help Center: https://support.google.com/notebooklm/
 - Official sources: Gemeente Den Haag, IND, government.nl, Belastingdienst.
 - Our COCO survey findings (to choose topics and questions).
