@@ -93,7 +93,7 @@ gantt
 
     section Learn
     Self-rating + before screen      :a1, 2026-12-14, 1d
-    Official Figma course            :a2, 2026-12-14, 10d
+    Official Figma course            :a2, 2026-12-15, 10d
 
     section Practise
     Practice project (chatbot UI)    :b1, 2026-12-26, 3d
