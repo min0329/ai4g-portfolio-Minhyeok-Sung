@@ -11,7 +11,7 @@ I will learn how to build an AI assistant that answers newcomers' questions **on
 
 Concretely, I will:
 
-1. **Build** a COCO assistant with at least **15 official sources** (e.g. Gemeente Den Haag, IND, government.nl, Belastingdienst, healthcare and housing pages) on the topics newcomers found hardest in our survey.
+1. **Build** a COCO assistant with at least **10 official sources** (e.g. Gemeente Den Haag, IND, government.nl, Belastingdienst, healthcare and housing pages) on the topics newcomers found hardest in our survey.
 2. **Make a test set** of **20 real newcomer questions** from our survey, plus **5 questions the assistant should not answer** (outside its sources), where it should say it does not know and point to an official service.
 3. **Compare with a normal chatbot:** first ask the same 20 questions to a general AI chatbot (free ChatGPT) without my sources. This is my comparison point ("round 0").
 4. **Test and improve my assistant in 3 rounds** (round 1 = first version). After each round I improve the sources and the assistant's instructions (custom chat settings: tone, step-by-step answers, always citing the source) and test again.
