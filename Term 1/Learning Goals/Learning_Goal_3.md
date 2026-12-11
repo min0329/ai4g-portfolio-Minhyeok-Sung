@@ -93,11 +93,11 @@ gantt
     axisFormat %b %d
 
     section Build
-    Learn NotebookLM + collect sources  :a1, 2026-12-14, 3d
-    Write test set (25 questions)       :a2, 2026-12-16, 3d
+    Learn NotebookLM + collect sources  :a1, 2026-12-19, 3d
+    Write test set (25 questions)       :a2, 2026-12-21, 3d
 
     section Test and improve
-    Round 0 + round 1 + scoring         :b1, 2026-12-18, 3d
+    Round 0 + round 1 + scoring         :b1, 2026-12-26, 3d
     Christmas break                     :crit, br, 2026-12-21, 14d
     Improve + round 2                   :b2, 2027-01-04, 5d
     Improve + round 3                   :b3, 2027-01-09, 4d
